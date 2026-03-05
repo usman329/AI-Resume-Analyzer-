@@ -1,0 +1,20 @@
+Profile image and details
+
+Recommended action:
+- Replace assets/profile.png with your preferred portrait image (e.g., the photo you attached).
+
+Roles / Bio to display:
+- Web Designer
+- n8n agent maker
+- Machine Learning enthusiast
+- Social Media Manager
+
+To replace the image locally using PowerShell (run from the repo root):
+
+Remove the cartoon image (if present):
+Remove-Item .\assets\124852522.jpeg -Force
+
+Copy your photo into place (example):
+Copy-Item C:\path\to\your\photo.jpg .\assets\profile.png -Force
+
+Then restart the app.
